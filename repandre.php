@@ -42,8 +42,8 @@ if (isset($_GET['id']) && !empty($_GET['id'])) {
                 $mail->isSMTP();
                 $mail->Host = 'smtp.gmail.com';
                 $mail->SMTPAuth = true;
-                $mail->Username = 'ghenimialaa14@gmail.com';
-                $mail->Password = 'cwlc vren icya dxlr';
+                $mail->Username = '';
+                $mail->Password = '';
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
                 $mail->Port = 587;
 
@@ -133,3 +133,4 @@ if (isset($_GET['id']) && !empty($_GET['id'])) {
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+
