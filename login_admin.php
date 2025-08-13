@@ -24,7 +24,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
    
     if (empty($email_err) && empty($password_err)) {
         
-        if ($email === "ghenimialaa14@gmail.com" && $password === "97481244") {
+        if ($email === "" && $password === "") {
           
             $_SESSION["loggedin"] = true;
             $_SESSION["email"] = $email;
@@ -123,4 +123,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
